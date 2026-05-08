@@ -13,6 +13,7 @@ rules:
   - pods
   - secrets
   - serviceaccounts
+  - serviceaccounts/token
   - services
   verbs:
   - create

@@ -26,8 +26,8 @@ var (
 	certManagerWebhookAssetFiles = []string{
 		"cert-manager-deployment/webhook/cert-manager-webhook-mutatingwebhookconfiguration.yaml",
 		"cert-manager-deployment/webhook/cert-manager-webhook-validatingwebhookconfiguration.yaml",
-		"cert-manager-deployment/webhook/cert-manager-webhook-dynamic-serving-rb.yaml",
 		"cert-manager-deployment/webhook/cert-manager-webhook-dynamic-serving-role.yaml",
+		"cert-manager-deployment/webhook/cert-manager-webhook-dynamic-serving-rb.yaml",
 		"cert-manager-deployment/webhook/cert-manager-webhook-sa.yaml",
 		"cert-manager-deployment/webhook/cert-manager-webhook-subjectaccessreviews-cr.yaml",
 		"cert-manager-deployment/webhook/cert-manager-webhook-subjectaccessreviews-crb.yaml",
